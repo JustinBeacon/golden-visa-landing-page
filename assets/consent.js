@@ -70,9 +70,6 @@
 
   function show() {
     if (!banner) {
-      var st = document.createElement('style');
-      st.textContent = css;
-      document.head.appendChild(st);
       banner = document.createElement('div');
       banner.className = 'gv-cookies';
       banner.setAttribute('role', 'dialog');
@@ -100,6 +97,9 @@
   }
 
   function init() {
+    var st = document.createElement('style');
+    st.textContent = css;
+    document.head.appendChild(st);
     document.querySelectorAll('[data-cookie-settings]').forEach(function (b) {
       b.addEventListener('click', function (e) { e.preventDefault(); show(); });
     });

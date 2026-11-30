@@ -121,14 +121,8 @@
  ]
 }
 </script>
-<!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3KVYL80FD3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-3KVYL80FD3');
-</script>
+<!-- Google Analytics 4: loads only after cookie consent -->
+<script src="assets/consent.js?v=1"></script>
 
 
 <!-- Fonts -->
@@ -1309,6 +1303,7 @@
             <li><a href="/#why-choose-us">Why Us</a></li>
             <li><a href="/#home">Check Eligibility</a></li>
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><button type="button" class="cookie-settings-link" data-cookie-settings>Cookie Settings</button></li>
             <li><a href="terms.html">Terms & Conditions</a></li>
           </ul>
         </div>
